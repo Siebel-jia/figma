@@ -3,9 +3,7 @@
     <view class="header-section">
       <text class="main-title">Design your own card here!</text>
       <view class="divider-line"></view>
-      <view class="image-placeholder">
-        <text class="placeholder-text">Use this image to complete your card</text>
-      </view>
+      <image class="header-image" src="https://picsum.photos/800/400?random=1" mode="aspectFill" />
     </view>
 
     <view class="thumbnail-card">
@@ -42,9 +40,9 @@
     <view class="whats-in-section">
       <text class="section-desc">Check out the examples below. They're for you to hack up, replicate, and make your own.</text>
       <view class="image-grid">
-        <view class="image-item" style="background-color: #E8F5E9;"></view>
-        <view class="image-item" style="background-color: #FFF3E0;"></view>
-        <view class="image-item" style="background-color: #E3F2FD;"></view>
+        <image class="image-item" src="https://picsum.photos/300/200?random=2" mode="aspectFill" />
+        <image class="image-item" src="https://picsum.photos/300/200?random=3" mode="aspectFill" />
+        <image class="image-item" src="https://picsum.photos/300/200?random=4" mode="aspectFill" />
       </view>
       <view class="divider-line"></view>
     </view>
@@ -100,16 +98,16 @@ Oh! Onions. Yams. Avocados. Lettuce. Arugula (to some, "rocket"). Persian cucumb
       </view>
 
       <view class="image-section">
-        <view class="large-image"></view>
+        <image class="large-image" src="https://picsum.photos/800/360?random=5" mode="aspectFill" />
         <text class="image-caption"><text class="caption-bold">Central California</text> — The person who grew these was located in Central California and, er, hopefully very well-compensated.</text>
       </view>
 
-      <view class="side-image"></view>
+      <image class="side-image" src="https://picsum.photos/800/200?random=6" mode="aspectFill" />
     </view>
 
     <view class="shopping-cart-section">
       <view class="cart-item">
-        <view class="item-image" style="background-color: #FFF3E0;"></view>
+        <image class="item-image" src="https://picsum.photos/160/160?random=7" mode="aspectFill" />
         <view class="item-info">
           <text class="item-name">Heirloom tomato</text>
           <text class="item-price">$5.99</text>
@@ -122,7 +120,7 @@ Oh! Onions. Yams. Avocados. Lettuce. Arugula (to some, "rocket"). Persian cucumb
       </view>
 
       <view class="cart-item">
-        <view class="item-image" style="background-color: #EFEBE9;"></view>
+        <image class="item-image" src="https://picsum.photos/160/160?random=8" mode="aspectFill" />
         <view class="item-info">
           <text class="item-name">Organic ginger</text>
           <text class="item-price">$6.50</text>
@@ -135,7 +133,7 @@ Oh! Onions. Yams. Avocados. Lettuce. Arugula (to some, "rocket"). Persian cucumb
       </view>
 
       <view class="cart-item">
-        <view class="item-image" style="background-color: #FFF8E1;"></view>
+        <image class="item-image" src="https://picsum.photos/160/160?random=9" mode="aspectFill" />
         <view class="item-info">
           <text class="item-name">Sweet onion</text>
           <text class="item-price">$3.00</text>
@@ -192,19 +190,11 @@ import { ref } from 'vue'
   margin: 24rpx 0;
 }
 
-.image-placeholder {
+.header-image {
   width: 100%;
   height: 400rpx;
-  background-color: #f5f5f5;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  border-radius: 8rpx;
   margin-top: 16rpx;
-}
-
-.placeholder-text {
-  font-size: 28rpx;
-  color: #888888;
 }
 
 .thumbnail-card {
